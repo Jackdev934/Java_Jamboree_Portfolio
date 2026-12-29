@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Question Page FXML
+
+   Defines the layout for viewing an individual coding question.
+   Includes the shared top navigation bar, side navigation menu, question
+   details card, bookmark button, solution input area, comment input area,
+   displayed solution section, stats panel placeholder, and recent comments panel.
+   
+   Controller: com.controllers.QuestionController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="885.0" prefWidth="1280.0" styleClass="app-background" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.controllers.QuestionController">
+
+   <children>
+
+      <!-- TOP BAR -->
+      <Pane prefHeight="60.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label layoutX="96.0" layoutY="17.0" styleClass="top-brand" text="Java Jamboree Coding Camp" />
+
+            <Button layoutX="950.0" layoutY="14.0" mnemonicParsing="false" onAction="#toAccount" styleClass="top-account-icon" text="👤" />
+
+            <Label fx:id="username_label" layoutX="985.0" layoutY="17.0" styleClass="top-user" text="User" />
+
+            <Button fx:id="btn_Logout" layoutX="1150.0" layoutY="18.0" mnemonicParsing="false" onAction="#logout" styleClass="top-logout" text="Logout" />
+            <ImageView id="Logo" fitHeight="61.0" fitWidth="78.0" layoutX="18.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@images/JavaJambLogo-removebg-preview.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+
+      <!-- SIDEBAR -->
+      <VBox prefWidth="150.0" spacing="20.0" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="70.0">
+         <children>
+            <Button onAction="#toDaily" styleClass="side-button" text="Dashboard" />
+            <Button onAction="#toQuestions" styleClass="side-button-active" text="Questions" />
+            <Button onAction="#toLeaderboard" styleClass="side-button" text="Leaderboards" />
+            <Button onAction="#toBookmarked" styleClass="side-button" text="Bookmarks" />
+            <Button onAction="#toInProgress" styleClass="side-button" text="In Progress" />
+         </children>
+      </VBox>
+
+      <!-- RIGHT SIDE -->
+      <VBox prefWidth="250.0" spacing="12.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="70.0">
+         <children>
+            <Pane prefHeight="160.0" prefWidth="250.0" styleClass="question-stats-holder">
+               <children>
+                  <Pane id="Stat-Box" fx:id="stats_pane" layoutY="14.0" prefHeight="140.0" prefWidth="250.0" styleClass="right-card" />
+               </children></Pane>
+
+                  <Pane fx:id="sideQuestionPane" prefHeight="616.0" prefWidth="250.0" styleClass="right-card">
+               <children>
+                  <Label layoutX="60.0" layoutY="10.0" styleClass="right-card-title" text="Recent Comments" />
+                  <VBox fx:id="commentsVBox" layoutX="10.0" layoutY="40.0" prefHeight="562.0" prefWidth="227.0" />
+               </children>
+            </Pane>
+         </children>
+      </VBox>
+
+      <!-- CENTER CONTENT -->
+      <ScrollPane fitToWidth="true" prefWidth="839.0" styleClass="question-scroll" AnchorPane.bottomAnchor="10.0" AnchorPane.leftAnchor="170.0" AnchorPane.rightAnchor="271.0" AnchorPane.topAnchor="70.0">
+         <content>
+            <VBox alignment="TOP_CENTER" maxWidth="800.0" spacing="16.0" styleClass="question-page-wrap">
+               <children>
+
+                  <!-- MAIN CARD -->
+                  <Pane maxWidth="800.0" prefHeight="235.0" styleClass="question-main-card">
+                     <children>
+                        <Label fx:id="questionTitle_label" layoutX="20.0" layoutY="12.0" prefWidth="560.0" styleClass="question-page-title" text="Question Title" />
+
+                        <Label fx:id="difficulty_label" layoutX="620.0" layoutY="14.0" styleClass="difficulty-pill" text="Easy" />
+
+                        <Button fx:id="btn_Bookmark" layoutX="700.0" layoutY="11.0" mnemonicParsing="false" onAction="#toggleBookmark" styleClass="bookmark-button">
+                           <graphic>
+                              <ImageView fx:id="bookmarkImage" fitHeight="36.0" fitWidth="36.0" preserveRatio="true" />
+                           </graphic>
+                        </Button>
+
+                        <Label layoutX="20.0" layoutY="50.0" styleClass="question-section-label" text="Description" />
+
+                        <Label fx:id="description_label" layoutX="20.0" layoutY="70.0" prefWidth="740.0" styleClass="question-body-text" wrapText="true" />
+                     </children>
+                  </Pane>
+
+                  <!-- SOLUTION INPUT -->
+                  <Pane maxWidth="800.0" prefHeight="150.0" styleClass="question-main-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="14.0" styleClass="question-section-label" text="Your Solution" />
+
+                        <Pane fx:id="user_solution_pane" layoutX="20.0" layoutY="40.0" prefHeight="80.0" prefWidth="740.0" styleClass="question-inner-box" />
+
+                        <Button fx:id="btn_solutionSubmit" layoutX="720.0" layoutY="125.0" styleClass="small-gradient-button" text="" />
+                     </children>
+                  </Pane>
+
+                  <!-- COMMENTS -->
+                  <Pane maxWidth="800.0" prefHeight="170.0" styleClass="question-main-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="14.0" styleClass="question-section-label" text="Comments and Discussion" />
+
+                        <Button fx:id="btn_commentSubmit" layoutX="720.0" layoutY="140.0" styleClass="small-gradient-button" text="" />
+
+                        <Pane fx:id="comment_pane" layoutX="18.0" layoutY="46.0" prefHeight="80.0" prefWidth="740.0" styleClass="question-inner-box">
+                           <children>
+                              <TextField fx:id="comment_description" prefHeight="80.0" prefWidth="740.0" promptText="Description" styleClass="comment_description" stylesheets="@styles.css" />
+                           </children>
+                        </Pane>
+                     </children>
+                  </Pane>
+
+                  <!-- SOLUTION -->
+                  <Pane fx:id="solution_container" maxWidth="800.0" prefHeight="170.0" styleClass="question-main-card">
+                     <children>
+                        <Label layoutX="20.0" layoutY="14.0" styleClass="question-section-label" text="Solution" />
+
+                        <Pane fx:id="solutions_pane" layoutX="20.0" layoutY="40.0" prefHeight="100.0" prefWidth="740.0" styleClass="question-inner-box" />
+                     </children>
+                  </Pane>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" />
+                  <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" />
+
+               </children>
+            </VBox>
+         </content>
+      </ScrollPane>
+
+   </children>
+
+   <stylesheets>
+      <URL value="@styles.css" />
+   </stylesheets>
+
+</AnchorPane>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Stats Component FXML
+
+   Defines a reusable stats panel for displaying the current user's streak,
+   problems solved, and leaderboard rank.
+
+   Controller: com.controllers.StatsController
+   Author: Alec Williams
+-->
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+<?import java.net.URL?>
+
+<Pane fx:id="StatsPane"
+      prefHeight="129.0" prefWidth="232.0"
+      fx:controller="com.controllers.StatsController"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1">
+
+   <children>
+      <Label layoutX="96.0" layoutY="12.0"
+             text="Stats"
+             styleClass="right-card-title" />
+
+      <Label layoutX="24.0" layoutY="42.0"
+             text="Current Streak"
+             styleClass="right-card-text" />
+
+      <Label fx:id="streak_Label"
+             layoutX="188.0" layoutY="42.0"
+             text="0"
+             styleClass="right-card-value" />
+
+      <Label layoutX="24.0" layoutY="68.0"
+             text="Problems Solved"
+             styleClass="right-card-text" />
+
+      <Label fx:id="problemsSolved_Label"
+             layoutX="188.0" layoutY="68.0"
+             text="0"
+             styleClass="right-card-value" />
+
+      <Label layoutX="24.0" layoutY="94.0"
+             text="Leaderboard Rank"
+             styleClass="right-card-text" />
+
+      <Label fx:id="rank_Label"
+             layoutX="188.0" layoutY="94.0"
+             text="#"
+             styleClass="right-card-value" />
+   </children>
+
+       <stylesheets>
+       <URL value="@styles.css" />
+       </stylesheets>
+
+</Pane>

@@ -1,0 +1,41 @@
+========================================
+QUESTION EXPORT
+========================================
+
+Title: Number of Connected Components
+Prompt: Given an undirected graph with n nodes labeled from 0 to n - 1 and a list of edges where edges[i] = [a, b] indicates that there is an edge between nodes a and b, return the number of connected components in the graph.
+
+A connected component is a group of nodes such that there is a path between every pair of nodes in the group.
+Estimated Time: 25-35 minutes
+Course: None
+Difficulty: None
+Status: None
+Date: 03/22/2026
+Author: Mr.Edit
+
+----------------------------------------
+HINTS
+----------------------------------------
+1. Depth First Search can be implemented using recursion or an explicit stack.
+2. Track visited nodes to avoid cycles.
+3. Think about how to explore all connected components.
+
+----------------------------------------
+MAIN SOLUTIONS
+----------------------------------------
+Solution 1:
+Title: Recursive DFS
+Description: Use recursive DFS to explore each node and mark it as visited.
+Count how many times DFS is initiated to determine the number of connected components.
+
+Solution 2:
+Title: Iterative DFS (Stack)
+Description: Use an explicit stack to perform iterative DFS instead of recursion.
+
+
+----------------------------------------
+ADDITIONAL SOLUTIONS
+----------------------------------------
+No solutions available.
+
+Question ID: 7a2c1f5e-9c2a-4fcb-8c4b-91d7b1f3a221

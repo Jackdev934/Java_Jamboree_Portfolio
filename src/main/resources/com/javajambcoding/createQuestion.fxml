@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Create Question Page FXML
+
+   Defines the layout for the editor/admin create question page.
+   Includes shared navigation, question title/prompt/time fields,
+   hint entry area, solution entry area, and create question button.
+
+   Controller: com.controllers.CreateQuestionController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" styleClass="app-background"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.CreateQuestionController">
+
+   <children>
+
+      <ImageView fitHeight="61.0" fitWidth="78.0" layoutX="18.0" layoutY="2.0" preserveRatio="true">
+         <image>
+            <Image url="@images/JavaJambLogo-removebg-preview.png" />
+         </image>
+      </ImageView>
+
+      <Label layoutX="96.0" layoutY="17.0" styleClass="top-brand"
+             text="Java Jamboree Coding Camp" />
+
+      <Button fx:id="btn_Account" layoutX="950.0" layoutY="14.0"
+              onAction="#toAccount" styleClass="top-account-icon" text="👤" />
+
+      <Label fx:id="username_label" layoutX="985.0" layoutY="17.0"
+             styleClass="top-user" text="User" />
+
+      <Button fx:id="btn_Logout" layoutX="1150.0" layoutY="18.0"
+              onAction="#logout" styleClass="top-logout" text="Logout" />
+
+
+      <!-- SIDE NAV -->
+      <VBox layoutX="18.0" layoutY="86.0" spacing="20.0">
+         <children>
+            <Button fx:id="btn_Daily" onAction="#toDaily" styleClass="side-button" text="Dashboard" />
+            <Button fx:id="btn_Questions" onAction="#toQuestions" styleClass="side-button-active" text="Questions" />
+            <Button fx:id="btn_Leaderboard" onAction="#toLeaderboard" styleClass="side-button" text="Leaderboards" />
+            <Button fx:id="btn_Bookmarked" onAction="#toBookmarked" styleClass="side-button" text="Bookmarks" />
+            <Button fx:id="btn_InProgress" onAction="#toInProgress" styleClass="side-button" text="In Progress" />
+            <Button fx:id="btn_Completed" onAction="#toCompleted" styleClass="side-button" text="Completed" />
+         </children>
+      </VBox>
+
+      <!-- MAIN PANEL -->
+      <Pane layoutX="180.0" layoutY="50.0" prefHeight="620.0" prefWidth="1020.0" styleClass="main-panel">
+
+         <children>
+
+            <Label layoutX="415.0" layoutY="14.0" styleClass="panel-title" text="Create a Question" />
+
+            <Label layoutX="21.0" layoutY="111.0" text="Title:" textFill="WHITE">
+               <font><Font size="18.0" /></font>
+            </Label>
+
+            <TextField fx:id="question_title" layoutX="148.0" layoutY="111.0"
+                       styleClass="create-question-textfield" />
+
+            <Label layoutX="21.0" layoutY="159.0" text="Prompt:" textFill="WHITE">
+               <font><Font size="18.0" /></font>
+            </Label>
+
+            <TextField fx:id="question_content" layoutX="148.0" layoutY="159.0"
+                       styleClass="create-question-textfield" />
+
+            <Label layoutX="21.0" layoutY="205.0" text="Time Completion:" textFill="WHITE">
+               <font><Font size="18.0" /></font>
+            </Label>
+
+            <TextField fx:id="question_time" layoutX="148.0" layoutY="205.0"
+                       styleClass="create-question-textfield" />
+
+            <Label layoutX="21.0" layoutY="247.0" text="Hints:" textFill="WHITE">
+               <font><Font size="18.0" /></font>
+            </Label>
+
+            <VBox fx:id="hint_VBox" layoutX="148.0" layoutY="248.0"
+                  spacing="5.0" styleClass="create-question-textfield" />
+
+            <Button fx:id="btn_addHint" layoutX="478.0" layoutY="248.0"
+                    onAction="#handleAddHint" styleClass="create-question-button"
+                    text="Add Hint" />
+
+            <Pane layoutX="564.0" layoutY="75.0" prefHeight="486.0" prefWidth="442.0"
+                  styleClass="question-main-card">
+
+               <children>
+
+                  <Label layoutX="18.0" layoutY="44.0" text="Title:" textFill="WHITE" />
+                  <Label layoutX="18.0" layoutY="94.0" text="Description:" textFill="WHITE" />
+
+                  <VBox fx:id="solution_VBox" layoutX="123.0" layoutY="46.0"
+                        spacing="8.0" styleClass="auth-field" />
+
+                  <Button fx:id="btn_addSolution" layoutX="14.0" layoutY="449.0"
+                          onAction="#addSolutions" styleClass="create-question-button"
+                          text="Add Solution" />
+
+                  <Label layoutX="171.0" layoutY="3.0" text="Solutions:" textFill="WHITE" />
+
+               </children>
+            </Pane>
+
+            <Button fx:id="btn_createQuestion" layoutX="890.0" layoutY="577.0"
+                    styleClass="create-question-button" text="Create Question" />
+
+         </children>
+      </Pane>
+
+   </children>
+
+   <stylesheets>
+      <URL value="@styles.css" />
+   </stylesheets>
+
+</AnchorPane>

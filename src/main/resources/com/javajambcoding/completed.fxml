@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Completed Page FXML
+
+   Defines the layout for the page that displays questions the current user
+   has completed. Includes the shared top navigation bar, side navigation menu,
+   question table header, and completed question grid.
+   
+   Controller: com.controllers.CompletedController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" styleClass="app-background" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.controllers.CompletedController">
+
+   <children>
+
+      <Label layoutX="96.0" layoutY="17.0" styleClass="top-brand" text="Java Jamboree Coding Camp" />
+
+      <Button layoutX="950.0" layoutY="14.0" mnemonicParsing="false" onAction="#toAccount" styleClass="top-account-icon" text="👤" />
+
+      <Label fx:id="username_label" layoutX="985.0" layoutY="17.0" styleClass="top-user" text="User" />
+
+      <Button fx:id="btn_Logout" layoutX="1150.0" layoutY="18.0" mnemonicParsing="false" onAction="#logout" styleClass="top-logout" text="Logout" />
+
+      <VBox layoutX="18.0" layoutY="86.0" spacing="20.0">
+         <children>
+            <Button fx:id="btn_Daily" mnemonicParsing="false" onAction="#toDaily" styleClass="side-button" text="Dashboard" />
+
+            <Button fx:id="btn_Questions" mnemonicParsing="false" onAction="#toQuestions" styleClass="side-button" text="Questions" />
+
+            <Button fx:id="btn_Leaderboard" mnemonicParsing="false" onAction="#toLeaderboard" styleClass="side-button" text="Leaderboards" />
+
+            <Button fx:id="btn_Bookmarked" mnemonicParsing="false" onAction="#toBookmarked" styleClass="side-button" text="Bookmarks" />
+
+            <Button fx:id="btn_InProgress" mnemonicParsing="false" onAction="#toInProgress" styleClass="side-button" text="In Progress" />
+
+            <Button fx:id="btn_Completed" mnemonicParsing="false" onAction="#toCompleted" styleClass="side-button-active" text="Completed" />
+         </children>
+      </VBox>
+
+      <Pane layoutX="180.0" layoutY="52.0" prefHeight="620.0" prefWidth="820.0" styleClass="main-panel">
+
+         <children>
+
+            <Label layoutX="342.0" layoutY="16.0" styleClass="panel-title" text="Completed" />
+
+            <Pane layoutX="30.0" layoutY="60.0" prefHeight="54.0" prefWidth="760.0" styleClass="question-header-row">
+
+               <children>
+                  <Label layoutX="38.0" layoutY="17.0" styleClass="question-header-text" text="Title" />
+
+                  <Label layoutX="520.0" layoutY="17.0" styleClass="question-header-text" text="Difficulty" />
+
+                  <Label layoutX="640.0" layoutY="17.0" styleClass="question-header-text" text="Category" />
+               </children>
+            </Pane>
+
+            <GridPane fx:id="grid_Completed" hgap="0.0" layoutX="30.0" layoutY="126.0" prefHeight="460.0" prefWidth="760.0" vgap="10.0">
+
+               <columnConstraints>
+                  <ColumnConstraints minWidth="480.0" prefWidth="480.0" />
+                  <ColumnConstraints minWidth="130.0" prefWidth="130.0" />
+                  <ColumnConstraints minWidth="150.0" prefWidth="150.0" />
+               </columnConstraints>
+
+               <rowConstraints>
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+                  <RowConstraints minHeight="48.0" prefHeight="48.0" />
+               </rowConstraints>
+            </GridPane>
+
+         </children>
+      </Pane>
+      <ImageView fitHeight="61.0" fitWidth="78.0" layoutX="18.0" layoutY="2.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/JavaJambLogo-removebg-preview.png" />
+         </image>
+      </ImageView>
+
+   </children>
+
+   <stylesheets>
+      <URL value="@styles.css" />
+   </stylesheets>
+</AnchorPane>

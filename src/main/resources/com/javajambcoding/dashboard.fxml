@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Dashboard Page FXML
+
+   Defines the layout for the main dashboard page.
+   Includes shared navigation, the full daily question display area,
+   and a real stats summary panel.
+
+   Controller: com.controllers.DashboardController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="720.0" prefWidth="1280.0" styleClass="app-background" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.controllers.DashboardController">
+
+   <children>
+
+      <Label layoutX="36.0" layoutY="14.0" styleClass="top-brand" text="Java Jamboree Coding Camp" />
+
+      <Button layoutX="950.0" layoutY="14.0" mnemonicParsing="false" onAction="#toAccount" styleClass="top-account-icon" text="👤" />
+
+      <Label fx:id="nameLabel" layoutX="985.0" layoutY="17.0" onMouseClicked="#toAccount" styleClass="top-user" text="User" />
+
+      <Button layoutX="1150.0" layoutY="18.0" mnemonicParsing="false" onAction="#logout" styleClass="top-logout" text="Logout" />
+
+      <VBox layoutX="18.0" layoutY="86.0" spacing="20.0">
+         <children>
+            <Button styleClass="side-button-active" text="Dashboard" />
+            <Button onAction="#toQuestions" styleClass="side-button" text="Questions" />
+            <Button onAction="#toLeaderboard" styleClass="side-button" text="Leaderboards" />
+            <Button onAction="#toBookmarked" styleClass="side-button" text="Bookmarks" />
+            <Button onAction="#toInProgress" styleClass="side-button" text="In Progress" />
+            <Button onAction="#toCompleted" styleClass="side-button" text="Completed" />
+         </children>
+      </VBox>
+
+      <Pane layoutX="180.0" layoutY="52.0" prefHeight="620.0" prefWidth="820.0" styleClass="main-panel">
+         <children>
+            <Label layoutX="42.0" layoutY="28.0" styleClass="panel-title-large" text="Dashboard" />
+            <Pane fx:id="daily_quesiton_pane" layoutX="40.0" layoutY="95.0" prefHeight="490.0" prefWidth="766.0" />
+         </children>
+      </Pane>
+
+      <Pane layoutX="1018.0" layoutY="86.0" prefHeight="230.0" prefWidth="230.0" styleClass="right-card">
+         <children>
+            <Label layoutX="92.0" layoutY="14.0" styleClass="right-card-title" text="Stats" />
+
+            <Label layoutX="24.0" layoutY="48.0" styleClass="right-card-text" text="Current Streak" />
+            <Label fx:id="streakLabel" layoutX="188.0" layoutY="48.0" styleClass="right-card-value" text="0" />
+
+            <Label layoutX="24.0" layoutY="78.0" styleClass="right-card-text" text="Problems Solved" />
+            <Label fx:id="solvedLabel" layoutX="188.0" layoutY="78.0" styleClass="right-card-value" text="0" />
+
+            <Label layoutX="24.0" layoutY="108.0" styleClass="right-card-text" text="Leaderboard Rank" />
+            <Label fx:id="rankLabel" layoutX="188.0" layoutY="108.0" styleClass="right-card-value" text="#" />
+
+            <Label layoutX="24.0" layoutY="138.0" styleClass="right-card-text" text="In Progress" />
+            <Label fx:id="inProgressLabel" layoutX="188.0" layoutY="138.0" styleClass="right-card-value" text="0" />
+
+            <Label layoutX="24.0" layoutY="168.0" styleClass="right-card-text" text="Bookmarked" />
+            <Label fx:id="bookmarkedLabel" layoutX="188.0" layoutY="168.0" styleClass="right-card-value" text="0" />
+
+            <Label layoutX="24.0" layoutY="198.0" styleClass="muted-text" text="Click daily question to begin" />
+         </children>
+      </Pane>
+
+   </children>
+
+   <stylesheets>
+      <URL value="@styles.css" />
+   </stylesheets>
+
+</AnchorPane>

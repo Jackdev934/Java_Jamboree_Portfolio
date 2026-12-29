@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Code View Page FXML
+   
+   Defines the layout for the code viewing page.
+   Includes a button for opening a Java file and a RichTextFX CodeArea
+   inside a virtualized scroll pane for displaying source code.
+
+   Controller: com.controllers.CodeViewController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import org.fxmisc.flowless.VirtualizedScrollPane?>
+<?import org.fxmisc.richtext.CodeArea?>
+
+<BorderPane fx:id="codeViewRoot"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.controllers.CodeViewController">
+
+    <!-- CENTER CONTENT -->
+    <center>
+        <StackPane>
+
+            <!-- Code Area -->
+            <VirtualizedScrollPane fx:id="codeScrollPane">
+                <content>
+                    <CodeArea fx:id="codeArea"
+                              prefWidth="750"
+                              prefHeight="80"/>
+                </content>
+            </VirtualizedScrollPane>
+
+            <Button fx:id="openFileButton"
+                    text="Open Java File"
+                    onAction="#openFile"
+                    StackPane.alignment="TOP_RIGHT"/>
+
+        </StackPane>
+    </center>
+
+    <stylesheets>
+        <URL value="@styles.css"/>
+    </stylesheets>
+
+</BorderPane>

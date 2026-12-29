@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+   Section C Component FXML
+
+   Defines a reusable text-only section layout.
+   Displays a section title and content without media.
+
+   Controller: com.controllers.SectionCController
+   Stylesheet: styles.css
+   Author: Alec Williams
+-->
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane prefHeight="100.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.controllers.SectionCController">
+   <children>
+      <Label fx:id="title_label" layoutX="9.0" layoutY="6.0" text="Title" />
+      <Label fx:id="content_label" layoutX="14.0" layoutY="30.0" prefHeight="55.0" prefWidth="457.0" text="Content" />
+   </children>
+   <stylesheets>
+      <URL value="@styles.css" />
+   </stylesheets>
+</Pane>

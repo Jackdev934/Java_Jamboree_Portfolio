@@ -1,0 +1,409 @@
+[
+    {
+        "date": "2026-03-22",
+        "types": [
+            "Data_Structure",
+            "Algorithm_Design"
+        ],
+        "similar_questions": [
+            "c91f7d3a-2e6b-4c5a-9d8e-6a2b1f4e8d77"
+        ],
+        "comments": [
+            {
+                "date": "2026-04-26",
+                "like_count": 0,
+                "replies": [],
+                "writer": "3beff805-ef22-4eac-aa28-b597d0650ced",
+                "content": "hello",
+                "dislike_count": 0
+            },
+            {
+                "date": "2026-04-26",
+                "like_count": 0,
+                "replies": [],
+                "writer": "3beff805-ef22-4eac-aa28-b597d0650ced",
+                "content": "hello",
+                "dislike_count": 0
+            }
+        ],
+        "hints": [
+            "Recall the properties of a Binary Search Tree: left subtree values are less than the root and right subtree values are greater than the root.",
+            "Use recursion to check each subtree.",
+            "Pass a valid minimum and maximum range down the tree."
+        ],
+        "solutions": [],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Use recursion and pass lower and upper bounds to every node. If a node is outside its valid range, return false.",
+                "title": "Recursive Range Validation",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Start with the full valid range. For each node, check if its value is between the current minimum and maximum. Then recursively validate the left and right subtrees with updated bounds."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n), because each node is visited once. Space Complexity: O(h), where h is the height of the tree due to recursion."
+                    }
+                ]
+            }
+        ],
+        "title": "Validate Binary Search Tree",
+        "time_completion": "20-30 minutes",
+        "sections": [
+            {
+                "media": {
+                    "video_extention": null,
+                    "url": null,
+                    "image_extention": null
+                },
+                "title": "Problem Overview",
+                "content": "A Binary Search Tree must keep all values in the left subtree smaller than the current node and all values in the right subtree greater than the current node."
+            }
+        ],
+        "difficulty": "Easy",
+        "course": "csce146",
+        "id": "198394ed-5742-4dbb-b254-4a72f9fe95cd",
+        "prompt": "Given the root of a binary tree, determine whether it is a valid Binary Search Tree (BST).\n\nA valid BST is defined as follows:\n1. The left subtree of a node contains only nodes with values less than the node's value.\n2. The right subtree of a node contains only nodes with values greater than the node's value.\n3. Both the left and right subtrees must also be binary search trees.\n\nReturn true if the tree is a valid BST, and false otherwise.",
+        "status": "PUBLISHED"
+    },
+    {
+        "date": "2026-03-22",
+        "types": [
+            "Data_Structure",
+            "Algorithm_Design"
+        ],
+        "similar_questions": [],
+        "comments": [],
+        "hints": [
+            "Start by assuming the first element is the maximum.",
+            "Loop through the rest of the array.",
+            "Update the maximum whenever you find a larger value."
+        ],
+        "solutions": [],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Loop through the array once while tracking the largest value found so far.",
+                "title": "Linear Scan",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Set max to the first element. Then compare every other element to max. If the current element is larger, update max."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n). Space Complexity: O(1)."
+                    }
+                ]
+            }
+        ],
+        "title": "Find Maximum in an Array",
+        "time_completion": "10-15 minutes",
+        "sections": [
+            {
+                "media": {
+                    "video_extention": null,
+                    "url": null,
+                    "image_extention": null
+                },
+                "title": "Problem Overview",
+                "content": "This problem tests basic array traversal and comparison logic."
+            }
+        ],
+        "difficulty": "Easy",
+        "course": "csce145",
+        "id": "87fb42a7-7fc4-4920-8eaf-aaee8ebed941",
+        "prompt": "Given an array of integers, return the largest value in the array.\n\nAssume the array contains at least one value.",
+        "status": "PUBLISHED"
+    },
+    {
+        "date": "2026-03-22",
+        "types": [
+            "Data_Structure",
+            "Algorithm_Design"
+        ],
+        "similar_questions": [
+            "198394ed-5742-4dbb-b254-4a72f9fe95cd"
+        ],
+        "comments": [
+            {
+                "date": "2026-04-24",
+                "like_count": 12,
+                "replies": [],
+                "writer": "3f7c9a5e-8d42-4b91-9f6a-2c7e5d1a0b84",
+                "content": "Inorder traversal should give a strictly increasing sequence for a valid BST.",
+                "dislike_count": 1
+            }
+        ],
+        "hints": [
+            "In-order traversal of a BST gives sorted values.",
+            "Keep track of the previous node during traversal.",
+            "If the current node is not greater than the previous one, the tree is invalid."
+        ],
+        "solutions": [],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Perform an in-order traversal and make sure each visited value is greater than the previous value.",
+                "title": "Inorder Traversal Check",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Traverse the tree in order. Store the previously visited value. If the current value is less than or equal to the previous value, return false."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n), because each node is visited once. Space Complexity: O(h), where h is the tree height."
+                    }
+                ]
+            }
+        ],
+        "title": "Validate Binary Search Tree Inorder",
+        "time_completion": "20-25 minutes",
+        "sections": [
+            {
+                "media": {
+                    "video_extention": null,
+                    "url": null,
+                    "image_extention": null
+                },
+                "title": "Traversal Idea",
+                "content": "An in-order traversal visits the left subtree, then the root, then the right subtree. For a valid BST, this order should produce increasing values."
+            }
+        ],
+        "difficulty": "Medium",
+        "course": "csce146",
+        "id": "c91f7d3a-2e6b-4c5a-9d8e-6a2b1f4e8d77",
+        "prompt": "Given the root of a binary tree, determine whether it is a valid Binary Search Tree (BST).\n\nA valid BST is defined as follows:\n1. The left subtree of a node contains only nodes with values less than the node's value.\n2. The right subtree of a node contains only nodes with values greater than the node's value.\n3. Both the left and right subtrees must also be binary search trees.\n\nReturn true if the tree is a valid BST, and false otherwise.\n\nFollow-up: Can you solve it using in-order traversal?",
+        "status": "PUBLISHED"
+    },
+    {
+        "date": "2026-03-22",
+        "types": [
+            "Data_Structure",
+            "Algorithm_Design"
+        ],
+        "similar_questions": [],
+        "comments": [],
+        "hints": [
+            "Depth First Search can be implemented using recursion or an explicit stack.",
+            "Track visited nodes to avoid cycles.",
+            "Start a new search whenever you find an unvisited node."
+        ],
+        "solutions": [],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Use recursive DFS to explore each node and mark it as visited. Count how many times DFS is started.",
+                "title": "Recursive DFS",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Iterate through all nodes. If a node has not been visited, perform DFS starting from it and increment the component count."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n + e), where n is the number of nodes and e is the number of edges. Space Complexity: O(n)."
+                    }
+                ]
+            },
+            {
+                "comments": [],
+                "description": "Use a stack to perform DFS without recursion.",
+                "title": "Iterative DFS",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Build an adjacency list. Use a stack to visit all reachable nodes from each unvisited starting node."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n + e). Space Complexity: O(n)."
+                    }
+                ]
+            }
+        ],
+        "title": "Number of Connected Components",
+        "time_completion": "25-35 minutes",
+        "sections": [
+            {
+                "media": {
+                    "video_extention": null,
+                    "url": null,
+                    "image_extention": null
+                },
+                "title": "Graph Search",
+                "content": "This problem can be solved by exploring every connected group of nodes using DFS or BFS."
+            }
+        ],
+        "difficulty": "Hard",
+        "course": "csce146",
+        "id": "7a2c1f5e-9c2a-4fcb-8c4b-91d7b1f3a221",
+        "prompt": "Given an undirected graph with n nodes labeled from 0 to n - 1 and a list of edges where edges[i] = [a, b] indicates that there is an edge between nodes a and b, return the number of connected components in the graph.\n\nA connected component is a group of nodes such that there is a path between every pair of nodes in the group.",
+        "status": "PUBLISHED"
+    },
+    {
+        "date": "2026-03-22",
+        "types": [
+            "Conceptual",
+            "Algorithm_Design"
+        ],
+        "similar_questions": [],
+        "comments": [],
+        "hints": [
+            "Start from the end of the string.",
+            "Build a new string one character at a time.",
+            "You can also use two pointers if working with an array of characters."
+        ],
+        "solutions": [
+            {
+                "comments": [],
+                "description": "This is my answer",
+                "title": "My Solution",
+                "sections": []
+            },
+            {
+                "comments": [],
+                "description": "public class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}\n",
+                "title": "User Solution",
+                "sections": []
+            }
+        ],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Loop through the string from the last character to the first character and append each character to a result string.",
+                "title": "Backward Loop",
+                "sections": [
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Approach",
+                        "content": "Create an empty result string. Start at the final index of the input string and move backward until index 0."
+                    },
+                    {
+                        "media": {
+                            "video_extention": null,
+                            "url": null,
+                            "image_extention": null
+                        },
+                        "title": "Complexity",
+                        "content": "Time Complexity: O(n). Space Complexity: O(n)."
+                    }
+                ]
+            }
+        ],
+        "title": "Reverse a String",
+        "time_completion": "10 minutes",
+        "sections": [
+            {
+                "media": {
+                    "video_extention": null,
+                    "url": null,
+                    "image_extention": null
+                },
+                "title": "Problem Overview",
+                "content": "This problem checks basic string indexing and loop control."
+            }
+        ],
+        "difficulty": "Easy",
+        "course": "csce145",
+        "id": "8d5afb23-d71e-48f1-9b1e-06cea5752b59",
+        "prompt": "Given a string, return a new string with the characters in reverse order.",
+        "status": "PUBLISHED"
+    },
+    {
+        "date": "2026-04-26",
+        "types": [],
+        "similar_questions": [],
+        "comments": [],
+        "hints": [
+            "Hint1",
+            "Hint2"
+        ],
+        "solutions": [],
+        "author": "3beff805-ef22-4eac-aa28-b597d0650ced",
+        "main_solutions": [
+            {
+                "comments": [],
+                "description": "Aproach....",
+                "title": "Brute Force Approach",
+                "sections": []
+            },
+            {
+                "comments": [],
+                "description": "....",
+                "title": "HashMap ",
+                "sections": []
+            }
+        ],
+        "title": "Two Sum",
+        "time_completion": "30 minutes",
+        "sections": [],
+        "difficulty": null,
+        "course": null,
+        "id": "7b987881-0322-4b45-b441-721add30633e",
+        "prompt": "Given an array of integers...",
+        "status": "UNPUBLISHED"
+    }
+]

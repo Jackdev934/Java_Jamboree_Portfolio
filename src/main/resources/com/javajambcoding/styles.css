@@ -1,0 +1,717 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Global backgrounds */
+
+.auth-background,
+.app-background {
+    -fx-background-color: #06133A;
+}
+
+/* Home, login, signup */
+
+.auth-title {
+    -fx-text-fill: #4D8DFF;
+    -fx-font-size: 30px;
+    -fx-font-weight: 800;
+}
+
+.auth-subtitle {
+    -fx-text-fill: #3A86FF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.auth-card {
+    -fx-background-color: #1A254B;
+    -fx-background-radius: 22;
+    -fx-border-radius: 22;
+    -fx-border-color: #2D437E;
+    -fx-border-width: 1;
+}
+
+.auth-switch-wrap {
+    -fx-background-color: linear-gradient(to right, #2F7CF6, #4A8BFF);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-padding: 4;
+}
+
+.auth-switch-button,
+.auth-switch-button-active {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+}
+
+.auth-switch-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #14D8FF;
+}
+
+.auth-switch-button-active {
+    -fx-background-color: #0D1D52;
+    -fx-text-fill: #DCE7FF;
+}
+
+.field-label {
+    -fx-text-fill: #E7EEFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+}
+
+.auth-field {
+    -fx-background-color: #0F1E52;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: transparent;
+    -fx-text-fill: #F2F6FF;
+    -fx-prompt-text-fill: #C7D3F6;
+    -fx-font-size: 15px;
+    -fx-padding: 0 14 0 14;
+}
+
+.auth-field:focused {
+    -fx-background-color: #10235C;
+    -fx-border-color: #2F86FF;
+    -fx-border-width: 1.2;
+}
+
+.auth-date-picker {
+    -fx-background-color: transparent;
+}
+
+.auth-date-picker > .text-field {
+    -fx-background-color: #0F1E52;
+    -fx-background-radius: 10 0 0 10;
+    -fx-border-radius: 10 0 0 10;
+    -fx-border-color: transparent;
+    -fx-text-fill: #F2F6FF;
+    -fx-prompt-text-fill: #C7D3F6;
+    -fx-font-size: 15px;
+    -fx-padding: 0 14 0 14;
+}
+
+.auth-date-picker .arrow-button {
+    -fx-background-color: #0F1E52;
+    -fx-background-radius: 0 10 10 0;
+    -fx-border-radius: 0 10 10 0;
+}
+
+.auth-date-picker .arrow {
+    -fx-background-color: white;
+}
+
+.auth-main-button {
+    -fx-background-color: linear-gradient(to right, #4A8BFF, #9145F2);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+}
+
+.auth-main-button:hover {
+    -fx-opacity: 0.92;
+}
+
+.secondary-button {
+    -fx-background-color: #0F1E52;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #2F86FF;
+    -fx-border-width: 1;
+    -fx-text-fill: #DCE7FF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #132766;
+}
+
+.errorLabel {
+    -fx-text-fill: #FF6B81;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+/* Shared titles and text */
+
+.panel-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+}
+
+.page-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+}
+
+.panel-title-large {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 34px;
+    -fx-font-weight: 800;
+}
+
+.panel-subtitle {
+    -fx-text-fill: #AFC0F7;
+    -fx-font-size: 15px;
+}
+
+.page-body-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+}
+
+.muted-text {
+    -fx-text-fill: #AFC0F7;
+    -fx-font-size: 14px;
+}
+
+/* Top bar */
+
+.top-brand {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+}
+
+.top-user {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 20px;
+    -fx-font-weight: 700;
+}
+
+.top-logout {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+}
+
+.top-logout:hover {
+    -fx-text-fill: #AFC0F7;
+}
+
+.top-account-icon {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.top-account-icon:hover {
+    -fx-text-fill: #AFC0F7;
+}
+
+/* Sidebar */
+
+.side-button,
+.side-button-active {
+    -fx-pref-width: 155px;
+    -fx-pref-height: 42px;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: 500;
+    -fx-cursor: hand;
+    -fx-border-color: #000000;
+    -fx-border-width: 1;
+}
+
+.side-button {
+    -fx-background-color: #10235C;
+}
+
+.side-button:hover {
+    -fx-background-color: #173276;
+}
+
+.side-button-active {
+    -fx-background-color: linear-gradient(to right, #4A8BFF, #9145F2);
+}
+
+/* Shared app panels and cards */
+
+.main-panel {
+    -fx-background-color: #18244A;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #2D437E;
+    -fx-border-width: 1;
+}
+
+.question-card,
+.mini-card,
+.right-card {
+    -fx-background-color: #1D2B57;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: #2D437E;
+    -fx-border-width: 1;
+}
+
+.card-section-title,
+.right-card-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+}
+
+.daily-question-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+}
+
+.daily-question-text,
+.right-card-text,
+.top-question-item {
+    -fx-text-fill: #C7D3F6;
+    -fx-font-size: 14px;
+}
+
+.right-card-value {
+    -fx-text-fill: #54E3FF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.big-stat {
+    -fx-text-fill: #54E3FF;
+    -fx-font-size: 42px;
+    -fx-font-weight: 800;
+}
+
+/* Account page stat cards */
+
+.account-stat-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 15px;
+    -fx-font-weight: 700;
+}
+
+.account-stat-value {
+    -fx-text-fill: #54E3FF;
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+}
+
+/* Dashboard */
+
+.dashboard-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 34px;
+    -fx-font-weight: 800;
+}
+
+.dashboard-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+}
+
+/* Question lists */
+
+.question-header-row {
+    -fx-background-color: #2A3B73;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.question-header-text {
+    -fx-text-fill: #DCE7FF;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+}
+
+.question-row {
+    -fx-background-color: #1D2B57;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #2D437E;
+    -fx-border-width: 1;
+}
+
+.question-row:hover {
+    -fx-background-color: #263874;
+    -fx-cursor: hand;
+}
+
+.question-cell-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+}
+
+.solution-row {
+    -fx-background-color: #1D2B57;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #2D437E;
+    -fx-border-width: 1;
+}
+
+.solution-row:hover {
+    -fx-background-color: #263874;
+    -fx-cursor: hand;
+}
+
+.solution-cell-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+}
+
+.question-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+}
+
+.question-subtext {
+    -fx-text-fill: #C7D3F6;
+    -fx-font-size: 14px;
+}
+
+/* Difficulty colors */
+
+.easy {
+    -fx-text-fill: #4CAF50;
+    -fx-font-weight: 700;
+}
+
+.medium {
+    -fx-text-fill: #FFA726;
+    -fx-font-weight: 700;
+}
+
+.hard {
+    -fx-text-fill: #EF5350;
+    -fx-font-weight: 700;
+}
+
+/* Page placeholder titles */
+
+.bookmark-title,
+.inprogress-title,
+.completed-title,
+.leaderboard-title,
+.account-title,
+.question-page-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+}
+
+/* Leaderboard */
+
+.leaderboard-page-title {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 19px;
+    -fx-font-weight: 800;
+}
+
+.leaderboard-header-row {
+    -fx-background-color: #08153D;
+    -fx-background-radius: 10 10 0 0;
+    -fx-border-radius: 10 10 0 0;
+}
+
+.leaderboard-header-text {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+}
+
+.leaderboard-row {
+    -fx-background-color: #1D2B57;
+    -fx-border-color: #0F1633;
+    -fx-border-width: 0 0 1 0;
+}
+
+.leaderboard-rank-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+}
+
+.leaderboard-user-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 17px;
+    -fx-font-weight: 700;
+}
+
+.leaderboard-streak-text {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 17px;
+    -fx-font-weight: 500;
+}
+
+/* Current question page */
+
+.question-scroll {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.question-scroll .scroll-bar:vertical {
+    -fx-opacity: 0;
+    -fx-pref-width: 0;
+}
+
+.question-scroll .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-pref-height: 0;
+}
+
+.comment_description { 
+    -fx-background-color: #10235C;
+    -fx-background-radius: 10;
+    -fx-font-style: #c7d3f6;
+}
+
+.question-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.question-page-wrap {
+    -fx-alignment: top-center;
+    -fx-padding: 10 0 20 0;
+}
+
+.question-main-card {
+    -fx-background-color: #2A3B73;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: transparent;
+}
+
+.question-page-title {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: 800;
+}
+
+.question-section-label {
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.question-body-text {
+    -fx-text-fill: #DCE7FF;
+    -fx-font-size: 12px;
+}
+
+.question-inner-box {
+    -fx-background-color: #10235C;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+
+.difficulty-pill {
+    -fx-background-color: #2FAF68;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-text-fill: white;
+    -fx-font-size: 10px;
+    -fx-font-weight: 700;
+    -fx-padding: 3 10 3 10;
+    -fx-alignment: center;
+}
+
+.small-gradient-button {
+    -fx-background-color: linear-gradient(to right, #4A8BFF, #9145F2);
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-text-fill: transparent;
+    -fx-font-size: 1px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+    -fx-pref-width: 34;
+    -fx-pref-height: 18;
+    -fx-padding: 0;
+}
+
+.reveal-button {
+    -fx-background-color: linear-gradient(to right, #4A8BFF, #9145F2);
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-text-fill: transparent;
+    -fx-font-size: 1px;
+    -fx-font-weight: 700;
+    -fx-cursor: hand;
+    -fx-pref-width: 198;
+    -fx-pref-height: 12;
+    -fx-padding: 0;
+}
+
+/* Final demo readability fixes */
+
+.label {
+    -fx-text-fill: #F2F6FF;
+}
+
+.question-row .label,
+.leaderboard-row .label,
+.solution-row .label,
+.right-card .label,
+.mini-card .label,
+.main-panel .label {
+    -fx-text-fill: #F2F6FF;
+}
+
+.question-row Text,
+.leaderboard-row Text,
+.solution-row Text,
+.right-card Text,
+.mini-card Text,
+.main-panel Text {
+    -fx-fill: #F2F6FF;
+}
+
+.table-view,
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #DCE7FF;
+}
+
+.table-row-cell {
+    -fx-background-color: #1D2B57;
+    -fx-text-background-color: #F2F6FF;
+}
+
+.table-row-cell .text {
+    -fx-fill: #F2F6FF;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #F2F6FF;
+}
+
+.text-area,
+.text-area .content {
+    -fx-background-color: #10235C;
+    -fx-text-fill: #F2F6FF;
+    -fx-prompt-text-fill: #AFC0F7;
+}
+
+.text-field {
+    -fx-text-fill: #F2F6FF;
+    -fx-prompt-text-fill: #AFC0F7;
+}
+
+.bookmark-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.remove-bookmark-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #F2F6FF;
+    -fx-font-size: 18px;
+    -fx-font-weight: 800;
+    -fx-cursor: hand;
+    -fx-padding: 0;
+}
+
+.remove-bookmark-button:hover {
+    -fx-text-fill: #FF6B81;
+}
+
+.create-question-textfield {
+    -fx-background-color: #2A3B73;
+    -fx-text-fill: #FFFFFF;
+}
+
+.create-question-button {
+    -fx-pref-width: 100px;
+    -fx-pref-height: 23px;
+    -fx-background-color: #10235C;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+    -fx-cursor: hand;
+    -fx-border-color: #000000;
+    -fx-border-width: 1;
+}
+/* Code view */
+
+#openFileButton {
+    -fx-background-color: linear-gradient(to right, #3A86FF, #8338EC);
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-padding: 6 14;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+#openFileButton:hover {
+    -fx-opacity: 0.85;
+}
+
+#openFileButton:pressed {
+    -fx-opacity: 0.7;
+}
+
+/* CODE AREA */
+#codeArea {
+    -fx-background-color: #10235C;
+    -fx-font-family: "Consolas";
+    -fx-font-size: 13px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 125 10 10;
+}
+
+#codeArea .text {
+    -fx-fill: #E0E7FF;
+}
+
+#codeArea .caret {
+    -fx-stroke: white;
+}
+
+#codeArea .paragraph-box {
+    -fx-background-color: #10235C;
+}
+
+#codeArea .content {
+    -fx-background-color: #1C2541;
+}
+
+#codeScrollPane {
+    -fx-background-color: transparent;
+}
+
+#codeScrollPane .viewport {
+    -fx-background-color: transparent;
+}
+
+#codeScrollPane .thumb {
+    -fx-background-color: #3A86FF;
+    -fx-background-radius: 10;
+}
